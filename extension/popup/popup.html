@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dark Pattern Detector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Dark Pattern Detector</h1>
+      <span class="badge">prototype</span>
+    </header>
+    <p class="privacy">Runs only when you click. Nothing is sent anywhere unless you click <strong>Analyze page</strong>.</p>
+
+    <section class="disclosure" aria-labelledby="disclosure-title">
+      <h2 id="disclosure-title">What Analyze page sends</h2>
+      <p>The signals extracted from this tab (page address without its query string, page title, and for up to
+        300 buttons, links, labels, checkboxes and dialogs: visible text of at most 200 characters, colours,
+        sizes and positions) are sent to the analysis service running on <strong>this computer</strong> at
+        <code>http://127.0.0.1:8000</code>. Nothing leaves your computer, and the service does not store or log
+        page content. Form-field values are never read.</p>
+    </section>
+
+    <div class="actions">
+      <button id="analyze" type="button">Analyze page</button>
+      <button id="extract" type="button" class="secondary">Extract signals only (stays in this popup)</button>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+
+    <section id="analysis" hidden>
+      <h2 id="analysis-headline"></h2>
+      <p id="analysis-source" class="muted"></p>
+      <ul id="analysis-counts" class="status-counts"></ul>
+      <ol id="analysis-rules" class="rules"></ol>
+      <h3>Notes</h3>
+      <ul id="analysis-warnings" class="facts"></ul>
+      <p id="analysis-classifier" class="muted"></p>
+      <p id="analysis-notice" class="disclaimer"></p>
+      <details>
+        <summary>Raw report JSON</summary>
+        <textarea id="analysis-json" readonly rows="8" spellcheck="false" aria-label="Analysis report JSON"></textarea>
+      </details>
+    </section>
+
+    <section id="results" hidden>
+      <h2 id="page-title"></h2>
+      <p id="page-url" class="muted"></p>
+
+      <table id="counts" aria-label="Extracted elements by kind">
+        <thead><tr><th scope="col">Kind</th><th scope="col">Count</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <ul id="facts" class="facts"></ul>
+
+      <h3>Preview <span id="preview-note" class="muted"></span></h3>
+      <ol id="preview" class="preview"></ol>
+
+      <details>
+        <summary>Raw JSON</summary>
+        <button id="copy" type="button" class="secondary">Copy JSON</button>
+        <textarea id="json" readonly rows="8" spellcheck="false" aria-label="Extracted JSON"></textarea>
+      </details>
+
+      <p class="disclaimer">These are raw signals about markup and appearance. They do not show intent and are
+        not a finding that any pattern is present or that the page breaks any rule.</p>
+    </section>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Models and data artefacts
+models/*.joblib
+models/*.pkl
+models/checkpoints/
+data/raw/
+data/private/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+.venv_old/

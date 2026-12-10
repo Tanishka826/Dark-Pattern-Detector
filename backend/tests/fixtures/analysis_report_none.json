@@ -1,0 +1,228 @@
+{
+  "pipeline_version": "0.1.0",
+  "source": {
+    "schema_version": "0.1.0",
+    "extracted_at": "2026-10-13T19:11:07.835Z",
+    "page_url": "http://127.0.0.1:0/test/fixtures/sample_checkout.html",
+    "element_count": 30,
+    "extraction_truncated": false
+  },
+  "fields": [
+    {
+      "field": "options",
+      "status": "mapped",
+      "count": 5,
+      "reason": "Checkboxes/switches mapped; preselected is set only where page markup settles it."
+    },
+    {
+      "field": "cart_lines",
+      "status": "not_available",
+      "count": 0,
+      "reason": "The extension does not extract this signal (needs data beyond a single page snapshot)."
+    },
+    {
+      "field": "control_pairs",
+      "status": "needs_designation",
+      "count": 0,
+      "reason": "Accept/decline controls are never inferred from wording or appearance; supply PairHint entries."
+    },
+    {
+      "field": "price_observations",
+      "status": "not_available",
+      "count": 0,
+      "reason": "The extension does not extract this signal (needs data beyond a single page snapshot)."
+    },
+    {
+      "field": "prompt_events",
+      "status": "not_available",
+      "count": 0,
+      "reason": "The extension does not extract this signal (needs data beyond a single page snapshot)."
+    }
+  ],
+  "mapping_warnings": [
+    "2 radio control(s) were not mapped as options (MappingConfig.include_radios is off).",
+    "cost_amount and is_commitment are not extracted, so pre-selected options will report insufficient_signals in rule BS-001 until a cost source exists."
+  ],
+  "rules": {
+    "total": 5,
+    "assessed": 0,
+    "inconclusive": 5,
+    "triggered": 0,
+    "not_triggered": 0,
+    "assessment": "none",
+    "summary": "Rules that reached a conclusion on the supplied signals: 0 of 5 (0 triggered, 0 not triggered); inconclusive: 5. No rule could reach a conclusion, so nothing can be said about this page from these signals.",
+    "per_rule": [
+      {
+        "rule_id": "BS-001",
+        "category": "basket_sneaking",
+        "title": "Pre-selected option carrying a cost or commitment",
+        "status": "insufficient_signals",
+        "assessed": false,
+        "evidence_count": 0,
+        "evidence_subjects": [],
+        "missing": [
+          {
+            "path": "options[0].cost_amount_or_is_commitment",
+            "refers_to": "e2"
+          },
+          {
+            "path": "options[2].cost_amount_or_is_commitment",
+            "refers_to": "e6"
+          },
+          {
+            "path": "options[3].cost_amount_or_is_commitment",
+            "refers_to": "e8"
+          },
+          {
+            "path": "options[4].preselected",
+            "refers_to": "e14"
+          }
+        ]
+      },
+      {
+        "rule_id": "BS-002",
+        "category": "basket_sneaking",
+        "title": "Cart line with a cost not added by the user",
+        "status": "insufficient_signals",
+        "assessed": false,
+        "evidence_count": 0,
+        "evidence_subjects": [],
+        "missing": [
+          {
+            "path": "cart_lines",
+            "refers_to": null
+          }
+        ]
+      },
+      {
+        "rule_id": "II-001",
+        "category": "interface_interference",
+        "title": "De-emphasised decline option",
+        "status": "insufficient_signals",
+        "assessed": false,
+        "evidence_count": 0,
+        "evidence_subjects": [],
+        "missing": [
+          {
+            "path": "control_pairs",
+            "refers_to": null
+          }
+        ]
+      },
+      {
+        "rule_id": "DP-001",
+        "category": "drip_pricing",
+        "title": "Mandatory charge first shown late in the purchase flow",
+        "status": "insufficient_signals",
+        "assessed": false,
+        "evidence_count": 0,
+        "evidence_subjects": [],
+        "missing": [
+          {
+            "path": "price_observations[stage=product]",
+            "refers_to": null
+          }
+        ]
+      },
+      {
+        "rule_id": "NG-001",
+        "category": "nagging",
+        "title": "Prompt repeatedly re-shown after dismissal",
+        "status": "insufficient_signals",
+        "assessed": false,
+        "evidence_count": 0,
+        "evidence_subjects": [],
+        "missing": [
+          {
+            "path": "prompt_events",
+            "refers_to": null
+          }
+        ]
+      }
+    ]
+  },
+  "outcome": "no_findings_reported",
+  "findings": [],
+  "classifier_enabled": false,
+  "experimental": null,
+  "coverage_warnings": [
+    "2 radio control(s) were not mapped as options (MappingConfig.include_radios is off).",
+    "cost_amount and is_commitment are not extracted, so pre-selected options will report insufficient_signals in rule BS-001 until a cost source exists.",
+    "Rules that reached a conclusion on the supplied signals: 0 of 5 (0 triggered, 0 not triggered); inconclusive: 5. No rule could reach a conclusion, so nothing can be said about this page from these signals.",
+    "No classifier predictions were provided; text-based patterns were not assessed.",
+    "No findings were reported. This is not evidence that the page is safe or compliant."
+  ],
+  "interpretation_notice": "An empty or short list of findings does not mean the page is safe, compliant, or free of dark patterns. It reflects only what the supplied inputs allowed these components to check. Findings are potential signals, not legal determinations.",
+  "aggregated": {
+    "aggregator_version": "0.1.0",
+    "outcome": "no_findings_reported",
+    "inputs": {
+      "classifier_provided": false,
+      "rules_provided": true
+    },
+    "findings": [],
+    "superseded": [],
+    "suppressed_predictions": [],
+    "rule_outcomes": [
+      {
+        "rule_id": "BS-001",
+        "category": "basket_sneaking",
+        "status": "insufficient_signals",
+        "missing_signals": [
+          "options[0].cost_amount_or_is_commitment",
+          "options[2].cost_amount_or_is_commitment",
+          "options[3].cost_amount_or_is_commitment",
+          "options[4].preselected"
+        ]
+      },
+      {
+        "rule_id": "BS-002",
+        "category": "basket_sneaking",
+        "status": "insufficient_signals",
+        "missing_signals": [
+          "cart_lines"
+        ]
+      },
+      {
+        "rule_id": "II-001",
+        "category": "interface_interference",
+        "status": "insufficient_signals",
+        "missing_signals": [
+          "control_pairs"
+        ]
+      },
+      {
+        "rule_id": "DP-001",
+        "category": "drip_pricing",
+        "status": "insufficient_signals",
+        "missing_signals": [
+          "price_observations[stage=product]"
+        ]
+      },
+      {
+        "rule_id": "NG-001",
+        "category": "nagging",
+        "status": "insufficient_signals",
+        "missing_signals": [
+          "prompt_events"
+        ]
+      }
+    ],
+    "classifier_summary": null,
+    "coverage_warnings": [
+      "No classifier predictions were provided; text-based patterns were not assessed.",
+      "5 rule(s) returned insufficient_signals and did not run to a conclusion: BS-001, BS-002, II-001, DP-001, NG-001.",
+      "No findings were reported. This is not evidence that the page is safe or compliant."
+    ],
+    "interpretation_notice": "An empty or short list of findings does not mean the page is safe, compliant, or free of dark patterns. It reflects only what the supplied inputs allowed these components to check. Findings are potential signals, not legal determinations.",
+    "config": {
+      "benign_labels": [
+        "none"
+      ],
+      "label_to_category": {},
+      "min_score_by_type": {},
+      "conflict_policy": "prefer_rules"
+    },
+    "config_status": "provisional: not tuned or validated; see README"
+  }
+}

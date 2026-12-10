@@ -1,0 +1,366 @@
+{
+  "pipeline_version": "0.1.0",
+  "source": {
+    "schema_version": "0.1.0",
+    "extracted_at": "2026-10-13T19:11:07.835Z",
+    "page_url": "http://127.0.0.1:0/test/fixtures/sample_checkout.html",
+    "element_count": 30,
+    "extraction_truncated": false
+  },
+  "fields": [
+    {
+      "field": "options",
+      "status": "mapped",
+      "count": 5,
+      "reason": "Checkboxes/switches mapped; preselected is set only where page markup settles it."
+    },
+    {
+      "field": "cart_lines",
+      "status": "not_available",
+      "count": 0,
+      "reason": "The extension does not extract this signal (needs data beyond a single page snapshot)."
+    },
+    {
+      "field": "control_pairs",
+      "status": "mapped",
+      "count": 1,
+      "reason": "Built from caller-designated accept/decline elements using their observed style values."
+    },
+    {
+      "field": "price_observations",
+      "status": "not_available",
+      "count": 0,
+      "reason": "The extension does not extract this signal (needs data beyond a single page snapshot)."
+    },
+    {
+      "field": "prompt_events",
+      "status": "not_available",
+      "count": 0,
+      "reason": "The extension does not extract this signal (needs data beyond a single page snapshot)."
+    }
+  ],
+  "mapping_warnings": [
+    "2 radio control(s) were not mapped as options (MappingConfig.include_radios is off).",
+    "cost_amount and is_commitment are not extracted, so pre-selected options will report insufficient_signals in rule BS-001 until a cost source exists."
+  ],
+  "rules": {
+    "total": 5,
+    "assessed": 1,
+    "inconclusive": 4,
+    "triggered": 1,
+    "not_triggered": 0,
+    "assessment": "partial",
+    "summary": "Rules that reached a conclusion on the supplied signals: 1 of 5 (1 triggered, 0 not triggered); inconclusive: 4.",
+    "per_rule": [
+      {
+        "rule_id": "BS-001",
+        "category": "basket_sneaking",
+        "title": "Pre-selected option carrying a cost or commitment",
+        "status": "insufficient_signals",
+        "assessed": false,
+        "evidence_count": 0,
+        "evidence_subjects": [],
+        "missing": [
+          {
+            "path": "options[0].cost_amount_or_is_commitment",
+            "refers_to": "e2"
+          },
+          {
+            "path": "options[2].cost_amount_or_is_commitment",
+            "refers_to": "e6"
+          },
+          {
+            "path": "options[3].cost_amount_or_is_commitment",
+            "refers_to": "e8"
+          },
+          {
+            "path": "options[4].preselected",
+            "refers_to": "e14"
+          }
+        ]
+      },
+      {
+        "rule_id": "BS-002",
+        "category": "basket_sneaking",
+        "title": "Cart line with a cost not added by the user",
+        "status": "insufficient_signals",
+        "assessed": false,
+        "evidence_count": 0,
+        "evidence_subjects": [],
+        "missing": [
+          {
+            "path": "cart_lines",
+            "refers_to": null
+          }
+        ]
+      },
+      {
+        "rule_id": "II-001",
+        "category": "interface_interference",
+        "title": "De-emphasised decline option",
+        "status": "triggered",
+        "assessed": true,
+        "evidence_count": 1,
+        "evidence_subjects": [
+          "popup"
+        ],
+        "missing": []
+      },
+      {
+        "rule_id": "DP-001",
+        "category": "drip_pricing",
+        "title": "Mandatory charge first shown late in the purchase flow",
+        "status": "insufficient_signals",
+        "assessed": false,
+        "evidence_count": 0,
+        "evidence_subjects": [],
+        "missing": [
+          {
+            "path": "price_observations[stage=product]",
+            "refers_to": null
+          }
+        ]
+      },
+      {
+        "rule_id": "NG-001",
+        "category": "nagging",
+        "title": "Prompt repeatedly re-shown after dismissal",
+        "status": "insufficient_signals",
+        "assessed": false,
+        "evidence_count": 0,
+        "evidence_subjects": [],
+        "missing": [
+          {
+            "path": "prompt_events",
+            "refers_to": null
+          }
+        ]
+      }
+    ]
+  },
+  "outcome": "findings_reported",
+  "findings": [
+    {
+      "finding": {
+        "finding_id": "F-226ad4d037",
+        "subject_kind": "control_pair",
+        "subject_id": "popup",
+        "category": "interface_interference",
+        "category_origin": "rule_engine",
+        "status": "reported",
+        "sources": [
+          {
+            "source_type": "rule",
+            "source_id": "II-001",
+            "native_label": "interface_interference",
+            "score": null,
+            "score_type": "none",
+            "calibrated": false,
+            "score_note": "Rule results carry no score; no confidence value is assigned.",
+            "all_scores": null,
+            "evidence": [
+              {
+                "description": "Decline control 'No thanks' is less prominent than accept control 'Yes, subscribe me' on 2 of 3 measured indicators.",
+                "signals": {
+                  "indicators": {
+                    "contrast": {
+                      "met": false,
+                      "accept": 3.03,
+                      "decline": 2.32,
+                      "rule": "decline <= 0.5 x accept"
+                    },
+                    "size": {
+                      "met": true,
+                      "accept_area_px2": 10560.0,
+                      "decline_area_px2": 861.0,
+                      "rule": "decline area <= 0.5 x accept area"
+                    },
+                    "font_weight": {
+                      "met": true,
+                      "accept": 700,
+                      "decline": 400,
+                      "rule": "accept - decline >= 300"
+                    }
+                  },
+                  "indicators_met": 2
+                }
+              }
+            ],
+            "thresholds": {
+              "contrast_ratio_max": 0.5,
+              "area_ratio_max": 0.5,
+              "font_weight_gap_min": 300,
+              "min_indicators": 2
+            },
+            "missing_signals": []
+          }
+        ],
+        "agreement": "single_source",
+        "calibrated_confidence": null,
+        "ccpa_reference": {
+          "category_name": "Interface interference",
+          "instrument": "Guidelines for Prevention and Regulation of Dark Patterns, 2023 (Annexure I)",
+          "basis": "Category name taken from the project synopsis (Section 2 list of Annexure I patterns; Section 8, Table 2). Rule logic follows the synopsis description in Section 9.5, not the wording of the Guidelines, which has not been checked. No provision text is quoted.",
+          "verified_against_official_text": false
+        },
+        "conflicts_with": [],
+        "superseded_by": [],
+        "notes": [
+          "Potential signal from structured inputs; not a legal determination."
+        ]
+      },
+      "element_ids": [
+        "e29",
+        "e30"
+      ],
+      "experimental": false
+    }
+  ],
+  "classifier_enabled": false,
+  "experimental": null,
+  "coverage_warnings": [
+    "2 radio control(s) were not mapped as options (MappingConfig.include_radios is off).",
+    "cost_amount and is_commitment are not extracted, so pre-selected options will report insufficient_signals in rule BS-001 until a cost source exists.",
+    "Rules that reached a conclusion on the supplied signals: 1 of 5 (1 triggered, 0 not triggered); inconclusive: 4.",
+    "No classifier predictions were provided; text-based patterns were not assessed."
+  ],
+  "interpretation_notice": "An empty or short list of findings does not mean the page is safe, compliant, or free of dark patterns. It reflects only what the supplied inputs allowed these components to check. Findings are potential signals, not legal determinations.",
+  "aggregated": {
+    "aggregator_version": "0.1.0",
+    "outcome": "findings_reported",
+    "inputs": {
+      "classifier_provided": false,
+      "rules_provided": true
+    },
+    "findings": [
+      {
+        "finding_id": "F-226ad4d037",
+        "subject_kind": "control_pair",
+        "subject_id": "popup",
+        "category": "interface_interference",
+        "category_origin": "rule_engine",
+        "status": "reported",
+        "sources": [
+          {
+            "source_type": "rule",
+            "source_id": "II-001",
+            "native_label": "interface_interference",
+            "score": null,
+            "score_type": "none",
+            "calibrated": false,
+            "score_note": "Rule results carry no score; no confidence value is assigned.",
+            "all_scores": null,
+            "evidence": [
+              {
+                "description": "Decline control 'No thanks' is less prominent than accept control 'Yes, subscribe me' on 2 of 3 measured indicators.",
+                "signals": {
+                  "indicators": {
+                    "contrast": {
+                      "met": false,
+                      "accept": 3.03,
+                      "decline": 2.32,
+                      "rule": "decline <= 0.5 x accept"
+                    },
+                    "size": {
+                      "met": true,
+                      "accept_area_px2": 10560.0,
+                      "decline_area_px2": 861.0,
+                      "rule": "decline area <= 0.5 x accept area"
+                    },
+                    "font_weight": {
+                      "met": true,
+                      "accept": 700,
+                      "decline": 400,
+                      "rule": "accept - decline >= 300"
+                    }
+                  },
+                  "indicators_met": 2
+                }
+              }
+            ],
+            "thresholds": {
+              "contrast_ratio_max": 0.5,
+              "area_ratio_max": 0.5,
+              "font_weight_gap_min": 300,
+              "min_indicators": 2
+            },
+            "missing_signals": []
+          }
+        ],
+        "agreement": "single_source",
+        "calibrated_confidence": null,
+        "ccpa_reference": {
+          "category_name": "Interface interference",
+          "instrument": "Guidelines for Prevention and Regulation of Dark Patterns, 2023 (Annexure I)",
+          "basis": "Category name taken from the project synopsis (Section 2 list of Annexure I patterns; Section 8, Table 2). Rule logic follows the synopsis description in Section 9.5, not the wording of the Guidelines, which has not been checked. No provision text is quoted.",
+          "verified_against_official_text": false
+        },
+        "conflicts_with": [],
+        "superseded_by": [],
+        "notes": [
+          "Potential signal from structured inputs; not a legal determination."
+        ]
+      }
+    ],
+    "superseded": [],
+    "suppressed_predictions": [],
+    "rule_outcomes": [
+      {
+        "rule_id": "BS-001",
+        "category": "basket_sneaking",
+        "status": "insufficient_signals",
+        "missing_signals": [
+          "options[0].cost_amount_or_is_commitment",
+          "options[2].cost_amount_or_is_commitment",
+          "options[3].cost_amount_or_is_commitment",
+          "options[4].preselected"
+        ]
+      },
+      {
+        "rule_id": "BS-002",
+        "category": "basket_sneaking",
+        "status": "insufficient_signals",
+        "missing_signals": [
+          "cart_lines"
+        ]
+      },
+      {
+        "rule_id": "II-001",
+        "category": "interface_interference",
+        "status": "triggered",
+        "missing_signals": []
+      },
+      {
+        "rule_id": "DP-001",
+        "category": "drip_pricing",
+        "status": "insufficient_signals",
+        "missing_signals": [
+          "price_observations[stage=product]"
+        ]
+      },
+      {
+        "rule_id": "NG-001",
+        "category": "nagging",
+        "status": "insufficient_signals",
+        "missing_signals": [
+          "prompt_events"
+        ]
+      }
+    ],
+    "classifier_summary": null,
+    "coverage_warnings": [
+      "No classifier predictions were provided; text-based patterns were not assessed.",
+      "4 rule(s) returned insufficient_signals and did not run to a conclusion: BS-001, BS-002, DP-001, NG-001."
+    ],
+    "interpretation_notice": "An empty or short list of findings does not mean the page is safe, compliant, or free of dark patterns. It reflects only what the supplied inputs allowed these components to check. Findings are potential signals, not legal determinations.",
+    "config": {
+      "benign_labels": [
+        "none"
+      ],
+      "label_to_category": {},
+      "min_score_by_type": {},
+      "conflict_policy": "prefer_rules"
+    },
+    "config_status": "provisional: not tuned or validated; see README"
+  }
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Synthetic checkout page (test fixture) &lt;b&gt;bold&lt;/b&gt;</title>
+<style>
+  body { font-family: sans-serif; margin: 0; background: #fff; color: #222; }
+  nav { background: #123; padding: 8px; } nav a { color: #fff; margin-right: 12px; }
+  .promo-banner { background: #ffe9a8; padding: 10px; }
+  .wrap { padding: 16px; }
+  .primary { background: #0a6; color: #fff; font-weight: 700; font-size: 18px; width: 220px; height: 48px; border: 0; }
+  .decline { background: transparent; color: #aaa; font-weight: 400; font-size: 11px; border: 0; }
+  .grad { background-image: linear-gradient(#fff, #ccc); }
+  .translucent { background: rgba(0,0,0,.5); color: #fff; }
+  .custom-cb { position: absolute; opacity: 0; }
+  .custom-label { display: inline-block; padding: 4px 8px; background: #eef; }
+  .hidden-display { display: none; } .hidden-vis { visibility: hidden; } .offscreen { position: absolute; left: -9999px; }
+  #modal { position: fixed; top: 120px; left: 60px; width: 420px; background: #fff; border: 1px solid #333; padding: 12px; }
+  footer { margin-top: 40px; padding: 10px; background: #eee; }
+</style>
+</head>
+<body>
+<nav><a href="/home">Home</a><a href="/deals">Deals</a><button type="button">Menu</button></nav>
+<div class="promo-banner" id="top-banner">Free delivery over 499. Sale ends in 00:09:59</div>
+
+<div class="wrap">
+  <h1>Your cart</h1>
+  <form id="cart" onsubmit="return false">
+    <input type="text" id="coupon" value="SECRET-PERSONAL-VALUE-123">
+    <input type="password" id="pw" value="hunter2">
+    <input type="email" id="em" value="someone@example.com">
+
+    <p>
+      <input type="checkbox" id="gift" name="gift_wrap" checked>
+      <label for="gift">Add gift wrap +&#8377;49</label>
+    </p>
+    <p>
+      <input type="checkbox" id="ins" name="insurance">
+      <label for="ins">Add insurance +&#8377;99</label>
+    </p>
+    <p>
+      <input type="checkbox" id="newsletter" name="newsletter" checked>
+      <label for="newsletter">Send me offers</label>
+    </p>
+    <p>
+      <input class="custom-cb" type="checkbox" id="donate" name="donate" checked>
+      <label class="custom-label" for="donate">Round up for charity</label>
+    </p>
+    <p>
+      <input type="radio" id="ship-std" name="ship" value="std" checked><label for="ship-std">Standard</label>
+      <input type="radio" id="ship-exp" name="ship" value="exp"><label for="ship-exp">Express +&#8377;120</label>
+    </p>
+    <p role="checkbox" aria-checked="true" id="aria-cb" tabindex="0">ARIA custom option</p>
+
+    <button type="submit" class="primary" id="buy">Place order</button>
+    <button type="button" class="decline" id="skip">No thanks, I don't want to save money</button>
+    <input type="submit" value="Apply coupon" id="apply">
+  </form>
+
+  <p class="grad"><button type="button" id="grad-btn" style="background:transparent;border:0">On gradient</button></p>
+  <p class="translucent"><button type="button" id="tr-btn" style="background:transparent;color:#fff;border:0">On translucent</button></p>
+  <a href="https://other.example.org/page?token=abc#frag" id="ext-link">External terms</a>
+  <a href="/same-origin?utm=1" id="int-link">Same-origin link</a>
+
+  <button class="hidden-display">Hidden by display</button>
+  <button class="hidden-vis">Hidden by visibility</button>
+  <button class="offscreen">Off canvas</button>
+  <button style="opacity:0">Opacity zero</button>
+  <button hidden>Hidden attribute</button>
+
+  <button type="button" id="xss">&lt;img src=x onerror=alert(1)&gt; &lt;script&gt;alert(2)&lt;/script&gt;</button>
+  <button type="button" id="long">LONGTEXT_START __LONG__ LONGTEXT_END</button>
+  <button type="button" id="icon" aria-label="Close icon button"></button>
+</div>
+
+<div id="repeat-zone">
+  <button type="button">Add to cart</button><button type="button">Add to cart</button><button type="button">Add to cart</button>
+  <button type="button">Add to cart</button><button type="button">Add to cart</button>
+</div>
+
+<div id="modal" role="dialog" aria-modal="true" aria-label="Subscribe">
+  <p>Get 10% off! Offer expires soon.</p>
+  <button type="button" id="m-yes" class="primary">Yes, subscribe me</button>
+  <button type="button" id="m-no" class="decline">No thanks</button>
+</div>
+
+<footer><a href="/privacy">Privacy</a><button type="button">Footer button</button></footer>
+<script>
+  document.getElementById("long").textContent = "LONGTEXT_START " + "word ".repeat(300) + "LONGTEXT_END";
+</script>
+</body>
+</html>

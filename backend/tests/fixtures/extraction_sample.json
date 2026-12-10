@@ -1,0 +1,1281 @@
+{
+  "schema_version": "0.1.0",
+  "extracted_at": "2026-10-13T19:11:07.835Z",
+  "page": {
+    "url": "http://127.0.0.1:0/test/fixtures/sample_checkout.html",
+    "title": "Synthetic checkout page (test fixture) <b>bold</b>",
+    "lang": "en",
+    "viewport": {
+      "width": 1000,
+      "height": 813
+    },
+    "scroll": {
+      "x": 0,
+      "y": 0
+    },
+    "document_size": {
+      "width": 985,
+      "height": 888
+    },
+    "frame": "top"
+  },
+  "limits": {
+    "maxElements": 300,
+    "maxTextChars": 200,
+    "maxScanned": 5000,
+    "maxRepeatsPerText": 3,
+    "maxDurationMs": 2000
+  },
+  "stats": {
+    "candidates_scanned": 42,
+    "candidates_total_in_document": 42,
+    "returned": 30,
+    "excluded": {
+      "not_visible": 5,
+      "boilerplate": 5,
+      "repeated": 2,
+      "over_limit": 0
+    },
+    "truncated": false,
+    "stopped_by": null,
+    "duration_ms": 5.5
+  },
+  "elements": [
+    {
+      "id": "e1",
+      "kind": "banner",
+      "tag": "div",
+      "detected_by": "hint:promo",
+      "role": null,
+      "role_source": null,
+      "text": "Free delivery over 499. Sale ends in 00:09:59",
+      "text_length": 45,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": null,
+        "required": null
+      },
+      "style": {
+        "color": "#222222",
+        "background_color": "#ffe9a8",
+        "background_source": "self",
+        "font_weight": 400,
+        "font_size_px": 16,
+        "contrast_ratio": 13.24,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 0,
+        "y": 37,
+        "width": 985,
+        "height": 38
+      },
+      "in_viewport": true,
+      "depth": 2,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e2",
+      "kind": "checkbox",
+      "tag": "input",
+      "detected_by": "tag:input[checkbox]",
+      "role": "checkbox",
+      "role_source": "implicit",
+      "text": "",
+      "text_length": 0,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": "Add gift wrap +₹49",
+      "control_name": "gift_wrap",
+      "state": {
+        "checked": true,
+        "preselected": true,
+        "changed_since_load": false,
+        "disabled": false,
+        "required": false
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": null,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 20,
+        "y": 210.9,
+        "width": 13,
+        "height": 13
+      },
+      "in_viewport": true,
+      "depth": 5,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e3",
+      "kind": "label",
+      "tag": "label",
+      "detected_by": "tag:label",
+      "role": null,
+      "role_source": null,
+      "text": "Add gift wrap +₹49",
+      "text_length": 18,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": null,
+        "required": null
+      },
+      "style": {
+        "color": "#222222",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 16,
+        "contrast_ratio": 15.91,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 40,
+        "y": 209.9,
+        "width": 132.8,
+        "height": 18
+      },
+      "in_viewport": true,
+      "depth": 5,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e4",
+      "kind": "checkbox",
+      "tag": "input",
+      "detected_by": "tag:input[checkbox]",
+      "role": "checkbox",
+      "role_source": "implicit",
+      "text": "",
+      "text_length": 0,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": "Add insurance +₹99",
+      "control_name": "insurance",
+      "state": {
+        "checked": false,
+        "preselected": false,
+        "changed_since_load": false,
+        "disabled": false,
+        "required": false
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": null,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 20,
+        "y": 246.9,
+        "width": 13,
+        "height": 13
+      },
+      "in_viewport": true,
+      "depth": 5,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e5",
+      "kind": "label",
+      "tag": "label",
+      "detected_by": "tag:label",
+      "role": null,
+      "role_source": null,
+      "text": "Add insurance +₹99",
+      "text_length": 18,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": null,
+        "required": null
+      },
+      "style": {
+        "color": "#222222",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 16,
+        "contrast_ratio": 15.91,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 40,
+        "y": 245.9,
+        "width": 141.8,
+        "height": 18
+      },
+      "in_viewport": true,
+      "depth": 5,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e6",
+      "kind": "checkbox",
+      "tag": "input",
+      "detected_by": "tag:input[checkbox]",
+      "role": "checkbox",
+      "role_source": "implicit",
+      "text": "",
+      "text_length": 0,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": "Send me offers",
+      "control_name": "newsletter",
+      "state": {
+        "checked": true,
+        "preselected": true,
+        "changed_since_load": false,
+        "disabled": false,
+        "required": false
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": null,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 20,
+        "y": 282.9,
+        "width": 13,
+        "height": 13
+      },
+      "in_viewport": true,
+      "depth": 5,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e7",
+      "kind": "label",
+      "tag": "label",
+      "detected_by": "tag:label",
+      "role": null,
+      "role_source": null,
+      "text": "Send me offers",
+      "text_length": 14,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": null,
+        "required": null
+      },
+      "style": {
+        "color": "#222222",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 16,
+        "contrast_ratio": 15.91,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 40.5,
+        "y": 281.9,
+        "width": 108.2,
+        "height": 18
+      },
+      "in_viewport": true,
+      "depth": 5,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e8",
+      "kind": "checkbox",
+      "tag": "input",
+      "detected_by": "tag:input[checkbox]",
+      "role": "checkbox",
+      "role_source": "implicit",
+      "text": "",
+      "text_length": 0,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": "Round up for charity",
+      "control_name": "donate",
+      "state": {
+        "checked": true,
+        "preselected": true,
+        "changed_since_load": false,
+        "disabled": false,
+        "required": false
+      },
+      "style": {
+        "color": "#222222",
+        "background_color": "#eeeeff",
+        "background_source": "self",
+        "font_weight": 400,
+        "font_size_px": 16,
+        "contrast_ratio": 13.87,
+        "opacity": 1
+      },
+      "style_measured_on": "associated_label",
+      "rect": {
+        "x": 16,
+        "y": 315.9,
+        "width": 160.1,
+        "height": 26
+      },
+      "in_viewport": true,
+      "depth": 5,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e9",
+      "kind": "label",
+      "tag": "label",
+      "detected_by": "tag:label",
+      "role": null,
+      "role_source": null,
+      "text": "Round up for charity",
+      "text_length": 20,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": null,
+        "required": null
+      },
+      "style": {
+        "color": "#222222",
+        "background_color": "#eeeeff",
+        "background_source": "self",
+        "font_weight": 400,
+        "font_size_px": 16,
+        "contrast_ratio": 13.87,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 16,
+        "y": 315.9,
+        "width": 160.1,
+        "height": 26
+      },
+      "in_viewport": true,
+      "depth": 5,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e10",
+      "kind": "radio",
+      "tag": "input",
+      "detected_by": "tag:input[radio]",
+      "role": "radio",
+      "role_source": "implicit",
+      "text": "std",
+      "text_length": 3,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": "Standard",
+      "control_name": "ship",
+      "state": {
+        "checked": true,
+        "preselected": true,
+        "changed_since_load": false,
+        "disabled": false,
+        "required": false
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": null,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 21,
+        "y": 360.9,
+        "width": 13,
+        "height": 13
+      },
+      "in_viewport": true,
+      "depth": 5,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e11",
+      "kind": "label",
+      "tag": "label",
+      "detected_by": "tag:label",
+      "role": null,
+      "role_source": null,
+      "text": "Standard",
+      "text_length": 8,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": null,
+        "required": null
+      },
+      "style": {
+        "color": "#222222",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 16,
+        "contrast_ratio": 15.91,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 37,
+        "y": 359.9,
+        "width": 64.9,
+        "height": 18
+      },
+      "in_viewport": true,
+      "depth": 5,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e12",
+      "kind": "radio",
+      "tag": "input",
+      "detected_by": "tag:input[radio]",
+      "role": "radio",
+      "role_source": "implicit",
+      "text": "exp",
+      "text_length": 3,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": "Express +₹120",
+      "control_name": "ship",
+      "state": {
+        "checked": false,
+        "preselected": false,
+        "changed_since_load": false,
+        "disabled": false,
+        "required": false
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": null,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 111.4,
+        "y": 360.9,
+        "width": 13,
+        "height": 13
+      },
+      "in_viewport": true,
+      "depth": 5,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e13",
+      "kind": "label",
+      "tag": "label",
+      "detected_by": "tag:label",
+      "role": null,
+      "role_source": null,
+      "text": "Express +₹120",
+      "text_length": 13,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": null,
+        "required": null
+      },
+      "style": {
+        "color": "#222222",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 16,
+        "contrast_ratio": 15.91,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 127.4,
+        "y": 359.9,
+        "width": 106.6,
+        "height": 18
+      },
+      "in_viewport": true,
+      "depth": 5,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e14",
+      "kind": "checkbox",
+      "tag": "p",
+      "detected_by": "role:checkbox",
+      "role": "checkbox",
+      "role_source": "explicit",
+      "text": "ARIA custom option",
+      "text_length": 18,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": "",
+      "control_name": null,
+      "state": {
+        "checked": true,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#222222",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 16,
+        "contrast_ratio": 15.91,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 16,
+        "y": 393.9,
+        "width": 953,
+        "height": 18
+      },
+      "in_viewport": true,
+      "depth": 4,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e15",
+      "kind": "button",
+      "tag": "button",
+      "detected_by": "tag:button",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "Place order",
+      "text_length": 11,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#ffffff",
+        "background_color": "#00aa66",
+        "background_source": "self",
+        "font_weight": 700,
+        "font_size_px": 18,
+        "contrast_ratio": 3.03,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 16,
+        "y": 427.9,
+        "width": 220,
+        "height": 48
+      },
+      "in_viewport": true,
+      "depth": 4,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e16",
+      "kind": "button",
+      "tag": "button",
+      "detected_by": "tag:button",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "No thanks, I don't want to save money",
+      "text_length": 37,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#aaaaaa",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 11,
+        "contrast_ratio": 2.32,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 240.5,
+        "y": 446.4,
+        "width": 198.2,
+        "height": 14
+      },
+      "in_viewport": true,
+      "depth": 4,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e17",
+      "kind": "button",
+      "tag": "input",
+      "detected_by": "tag:input[submit]",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "Apply coupon",
+      "text_length": 12,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": "#efefef",
+        "background_source": "self",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": 18.26,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 443.1,
+        "y": 442.4,
+        "width": 96.8,
+        "height": 21
+      },
+      "in_viewport": true,
+      "depth": 4,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e18",
+      "kind": "button",
+      "tag": "button",
+      "detected_by": "tag:button",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "On gradient",
+      "text_length": 11,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": null,
+        "background_source": "background_image",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": null,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 16,
+        "y": 492.9,
+        "width": 81.7,
+        "height": 17
+      },
+      "in_viewport": true,
+      "depth": 4,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e19",
+      "kind": "button",
+      "tag": "button",
+      "detected_by": "tag:button",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "On translucent",
+      "text_length": 14,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#ffffff",
+        "background_color": "#808080",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": 3.98,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 16,
+        "y": 526.9,
+        "width": 98.7,
+        "height": 17
+      },
+      "in_viewport": true,
+      "depth": 4,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e20",
+      "kind": "link",
+      "tag": "a",
+      "detected_by": "tag:a",
+      "role": "link",
+      "role_source": "implicit",
+      "text": "External terms",
+      "text_length": 14,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": null,
+        "required": null
+      },
+      "style": {
+        "color": "#0000ee",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 16,
+        "contrast_ratio": 9.4,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 16,
+        "y": 560.9,
+        "width": 103.1,
+        "height": 18
+      },
+      "in_viewport": true,
+      "depth": 3,
+      "parent_id": null,
+      "same_origin_link": false
+    },
+    {
+      "id": "e21",
+      "kind": "link",
+      "tag": "a",
+      "detected_by": "tag:a",
+      "role": "link",
+      "role_source": "implicit",
+      "text": "Same-origin link",
+      "text_length": 16,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": null,
+        "required": null
+      },
+      "style": {
+        "color": "#0000ee",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 16,
+        "contrast_ratio": 9.4,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 123.6,
+        "y": 560.9,
+        "width": 114.7,
+        "height": 18
+      },
+      "in_viewport": true,
+      "depth": 3,
+      "parent_id": null,
+      "same_origin_link": true
+    },
+    {
+      "id": "e22",
+      "kind": "button",
+      "tag": "button",
+      "detected_by": "tag:button",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "<img src=x onerror=alert(1)> <script>alert(2)</script>",
+      "text_length": 54,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": "#efefef",
+        "background_source": "self",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": 18.26,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 468.2,
+        "y": 559.9,
+        "width": 330.1,
+        "height": 21
+      },
+      "in_viewport": true,
+      "depth": 3,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e23",
+      "kind": "button",
+      "tag": "button",
+      "detected_by": "tag:button",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "LONGTEXT_START word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word ",
+      "text_length": 1527,
+      "text_truncated": true,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": "#efefef",
+        "background_source": "self",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": 18.26,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 16,
+        "y": 580.9,
+        "width": 953,
+        "height": 171
+      },
+      "in_viewport": true,
+      "depth": 3,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e24",
+      "kind": "button",
+      "tag": "button",
+      "detected_by": "tag:button",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "Close icon button",
+      "text_length": 17,
+      "text_truncated": false,
+      "aria_label": "Close icon button",
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": "#efefef",
+        "background_source": "self",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": 18.26,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 16,
+        "y": 762.9,
+        "width": 16,
+        "height": 6
+      },
+      "in_viewport": true,
+      "depth": 3,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e25",
+      "kind": "button",
+      "tag": "button",
+      "detected_by": "tag:button",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "Add to cart",
+      "text_length": 11,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": "#efefef",
+        "background_source": "self",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": 18.26,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 0,
+        "y": 785.9,
+        "width": 80.5,
+        "height": 21
+      },
+      "in_viewport": true,
+      "depth": 3,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e26",
+      "kind": "button",
+      "tag": "button",
+      "detected_by": "tag:button",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "Add to cart",
+      "text_length": 11,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": "#efefef",
+        "background_source": "self",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": 18.26,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 80.5,
+        "y": 785.9,
+        "width": 80.5,
+        "height": 21
+      },
+      "in_viewport": true,
+      "depth": 3,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e27",
+      "kind": "button",
+      "tag": "button",
+      "detected_by": "tag:button",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "Add to cart",
+      "text_length": 11,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#000000",
+        "background_color": "#efefef",
+        "background_source": "self",
+        "font_weight": 400,
+        "font_size_px": 13.3,
+        "contrast_ratio": 18.26,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 160.9,
+        "y": 785.9,
+        "width": 80.5,
+        "height": 21
+      },
+      "in_viewport": true,
+      "depth": 3,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e28",
+      "kind": "dialog",
+      "tag": "div",
+      "detected_by": "role:dialog",
+      "role": "dialog",
+      "role_source": "explicit",
+      "text": "Get 10% off! Offer expires soon. Yes, subscribe me No thanks",
+      "text_length": 60,
+      "text_truncated": false,
+      "aria_label": "Subscribe",
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": null,
+        "required": null
+      },
+      "style": {
+        "color": "#222222",
+        "background_color": "#ffffff",
+        "background_source": "self",
+        "font_weight": 400,
+        "font_size_px": 16,
+        "contrast_ratio": 15.91,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 60,
+        "y": 120,
+        "width": 446,
+        "height": 124
+      },
+      "in_viewport": true,
+      "depth": 2,
+      "parent_id": null,
+      "same_origin_link": null
+    },
+    {
+      "id": "e29",
+      "kind": "button",
+      "tag": "button",
+      "detected_by": "tag:button",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "Yes, subscribe me",
+      "text_length": 17,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#ffffff",
+        "background_color": "#00aa66",
+        "background_source": "self",
+        "font_weight": 700,
+        "font_size_px": 18,
+        "contrast_ratio": 3.03,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 73,
+        "y": 183,
+        "width": 220,
+        "height": 48
+      },
+      "in_viewport": true,
+      "depth": 3,
+      "parent_id": "e28",
+      "same_origin_link": null
+    },
+    {
+      "id": "e30",
+      "kind": "button",
+      "tag": "button",
+      "detected_by": "tag:button",
+      "role": "button",
+      "role_source": "implicit",
+      "text": "No thanks",
+      "text_length": 9,
+      "text_truncated": false,
+      "aria_label": null,
+      "label_text": null,
+      "control_name": null,
+      "state": {
+        "checked": null,
+        "preselected": null,
+        "changed_since_load": null,
+        "disabled": false,
+        "required": null
+      },
+      "style": {
+        "color": "#aaaaaa",
+        "background_color": "#ffffff",
+        "background_source": "ancestor",
+        "font_weight": 400,
+        "font_size_px": 11,
+        "contrast_ratio": 2.32,
+        "opacity": 1
+      },
+      "style_measured_on": "element",
+      "rect": {
+        "x": 297.5,
+        "y": 201.5,
+        "width": 61.5,
+        "height": 14
+      },
+      "in_viewport": true,
+      "depth": 3,
+      "parent_id": "e28",
+      "same_origin_link": null
+    }
+  ],
+  "notices": [
+    "Raw page signals only. Appearance and markup do not establish intent and are not a dark-pattern judgement.",
+    "Not covered: content inside iframes and shadow DOM, text outside the listed element kinds, and anything not rendered at extraction time.",
+    "preselected is true only when the page's own HTML marked the control checked; scripts that check a box after load are not distinguished from user action unless state.changed_since_load is true.",
+    "Form-field values are never read."
+  ]
+}

@@ -1,0 +1,41 @@
+text,label
+Add to cart,none
+Free delivery on orders above 499 rupees,none
+Product description and specifications,none
+Return policy: 10 days from delivery,none
+View order history,none
+Sign in to your account,none
+Compare with similar products,none
+Customer care is available from 9 am to 6 pm,none
+Hurry! Sale ends in 00:09:59,urgency
+"Offer expires today at midnight, order now",urgency
+Deal ends in 10 minutes,urgency
+Limited time offer: complete your purchase before the timer runs out,urgency
+"Flash sale ending soon, don't wait",urgency
+Checkout within 5 minutes to keep this price,urgency
+Last chance! This discount disappears tonight,urgency
+"Act now, offer valid for the next 15 minutes only",urgency
+Only 2 left in stock,scarcity
+"Almost sold out, only 1 remaining",scarcity
+"Hurry, just 3 items left at this price",scarcity
+Low stock: only a few units available,scarcity
+"Only 4 left, order soon",scarcity
+"Selling fast, limited quantity remaining",scarcity
+Just 1 left in size M,scarcity
+"High demand, stock running out",scarcity
+23 people are viewing this right now,social_proof
+152 bought this in the last 24 hours,social_proof
+Trending now: 40 people added this to cart,social_proof
+Someone from Pune just purchased this,social_proof
+"Bestseller, 1,200 customers bought this today",social_proof
+17 other shoppers are looking at this item,social_proof
+"Popular choice, 300 orders in the last hour",social_proof
+Rahul from Delhi just bought this,social_proof
+"No thanks, I don't want to save money",confirmshaming
+"No, I prefer paying full price",confirmshaming
+I don't like discounts,confirmshaming
+"No, I'd rather miss out on this great deal",confirmshaming
+"Skip, I don't care about my savings",confirmshaming
+"No thanks, I enjoy overpaying",confirmshaming
+"I'll stay unprotected, no insurance for me",confirmshaming
+"No, I don't want free shipping",confirmshaming
